@@ -4,15 +4,10 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 881272.4916504303,
-  "positions": {
-    "TMGH.CA": {
-      "qty": 1237,
-      "avg_price": 79.08857586081832
-    }
-  },
-  "fees_paid": 3540.7721,
-  "slippage_paid": 4744.6471,
+  "cash": 979120.4633599932,
+  "positions": {},
+  "fees_paid": 3614.2132,
+  "slippage_paid": 4843.1117,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -810,6 +805,20 @@
       "cost": 97832.5683,
       "fees": 73.3194,
       "slippage": 98.1027,
+      "requested_qty": 1237,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-11-29T20:46:49.595482+00:00",
+      "side": "SELL",
+      "symbol": "TMGH.CA",
+      "qty": 1237,
+      "price": 79.1604,
+      "ref_price": 79.24,
+      "proceeds": 97847.9717,
+      "fees": 73.4411,
+      "slippage": 98.4646,
+      "pnl": 15.4034,
       "requested_qty": 1237,
       "adv_known": true
     }
@@ -2033,6 +2042,13 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "equity": 979120.46,
+      "cash": 979120.46,
+      "pnl": -20879.54,
+      "positions": []
     }
   ],
   "extra": {}
