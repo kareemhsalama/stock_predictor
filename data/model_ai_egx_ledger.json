@@ -3784,12 +3784,28 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 906418.55,
+      "cash": 883720.55,
+      "pnl": -93581.45,
+      "positions": [
+        {
+          "symbol": "SWDY.CA",
+          "qty": 195.0,
+          "avg_entry": 116.2517,
+          "current_price": 116.4,
+          "market_value": 22698.0,
+          "unrealized_pnl": 28.91,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
     "peak_price": {
-      "SWDY.CA": 121.94000244140625,
-      "EAST.CA": 34.79999923706055
+      "SWDY.CA": 121.94000244140625
     },
     "bootstrapped": true
   }
