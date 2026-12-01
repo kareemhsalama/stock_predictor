@@ -2893,6 +2893,41 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 100067.05,
+      "cash": 75450.99,
+      "pnl": 67.05000000000291,
+      "positions": [
+        {
+          "symbol": "GOOGL",
+          "qty": 31.0,
+          "avg_entry": 279.12,
+          "current_price": 295.01,
+          "market_value": 9145.31,
+          "unrealized_pnl": 492.59,
+          "side": "long"
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 38.0,
+          "avg_entry": 220.843684,
+          "current_price": 157.0,
+          "market_value": 5966.0,
+          "unrealized_pnl": -2426.059992,
+          "side": "long"
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 23.0,
+          "avg_entry": 360.065217,
+          "current_price": 413.25,
+          "market_value": 9504.75,
+          "unrealized_pnl": 1223.250009,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
