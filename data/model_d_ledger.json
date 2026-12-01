@@ -2443,6 +2443,32 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 98930.4,
+      "cash": 91714.47,
+      "pnl": -1069.6000000000058,
+      "positions": [
+        {
+          "symbol": "BAC",
+          "qty": 80.0,
+          "avg_entry": 59.43125,
+          "current_price": 48.9,
+          "market_value": 3912.0,
+          "unrealized_pnl": -842.5,
+          "side": "long"
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 21.0,
+          "avg_entry": 214.79,
+          "current_price": 157.33,
+          "market_value": 3303.93,
+          "unrealized_pnl": -1206.66,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
