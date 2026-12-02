@@ -3801,6 +3801,23 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 907120.55,
+      "cash": 883720.55,
+      "pnl": -92879.45,
+      "positions": [
+        {
+          "symbol": "SWDY.CA",
+          "qty": 195.0,
+          "avg_entry": 116.2517,
+          "current_price": 120.0,
+          "market_value": 23400.0,
+          "unrealized_pnl": 730.91,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
