@@ -6645,6 +6645,86 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 102148.45,
+      "cash": 9148.33,
+      "pnl": 2148.449999999997,
+      "positions": [
+        {
+          "symbol": "AMD",
+          "qty": 8.0,
+          "avg_entry": 494.9475,
+          "current_price": 459.0,
+          "market_value": 3672.0,
+          "unrealized_pnl": -287.58,
+          "side": "long"
+        },
+        {
+          "symbol": "AMGN",
+          "qty": 18.0,
+          "avg_entry": 393.54,
+          "current_price": 485.515,
+          "market_value": 8739.27,
+          "unrealized_pnl": 1655.55,
+          "side": "long"
+        },
+        {
+          "symbol": "COP",
+          "qty": 72.0,
+          "avg_entry": 127.91,
+          "current_price": 141.525,
+          "market_value": 10189.8,
+          "unrealized_pnl": 980.28,
+          "side": "long"
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 63.0,
+          "avg_entry": 266.830794,
+          "current_price": 269.42,
+          "market_value": 16973.46,
+          "unrealized_pnl": 163.119978,
+          "side": "long"
+        },
+        {
+          "symbol": "LLY",
+          "qty": 13.0,
+          "avg_entry": 1150.048462,
+          "current_price": 1415.42,
+          "market_value": 18400.46,
+          "unrealized_pnl": 3449.829994,
+          "side": "long"
+        },
+        {
+          "symbol": "MRK",
+          "qty": 79.0,
+          "avg_entry": 141.873924,
+          "current_price": 144.77,
+          "market_value": 11436.83,
+          "unrealized_pnl": 228.790004,
+          "side": "long"
+        },
+        {
+          "symbol": "TMO",
+          "qty": 18.0,
+          "avg_entry": 618.518889,
+          "current_price": 700.24,
+          "market_value": 12604.32,
+          "unrealized_pnl": 1470.979998,
+          "side": "long"
+        },
+        {
+          "symbol": "XOM",
+          "qty": 67.0,
+          "avg_entry": 164.425522,
+          "current_price": 163.94,
+          "market_value": 10983.98,
+          "unrealized_pnl": -32.529974,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
