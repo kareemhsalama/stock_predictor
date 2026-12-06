@@ -4,15 +4,23 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 883720.5515950792,
+  "cash": 854497.22312962,
   "positions": {
     "SWDY.CA": {
       "qty": 195,
       "avg_price": 116.25172780739405
+    },
+    "HRHO.CA": {
+      "qty": 546,
+      "avg_price": 26.75172406095478
+    },
+    "EAST.CA": {
+      "qty": 432,
+      "avg_price": 33.83538687078258
     }
   },
-  "fees_paid": 2150.3582,
-  "slippage_paid": 2826.0384,
+  "fees_paid": 2177.6572,
+  "slippage_paid": 2855.2272,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -754,6 +762,32 @@
       "fees": 13.3363,
       "slippage": 13.3707,
       "requested_qty": 115,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-06T20:51:52.059919+00:00",
+      "side": "BUY",
+      "symbol": "HRHO.CA",
+      "qty": 546,
+      "price": 26.7267,
+      "ref_price": 26.7,
+      "cost": 14606.4413,
+      "fees": 13.6482,
+      "slippage": 14.5927,
+      "requested_qty": 546,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-06T20:51:52.510652+00:00",
+      "side": "BUY",
+      "symbol": "EAST.CA",
+      "qty": 432,
+      "price": 33.8038,
+      "ref_price": 33.77,
+      "cost": 14616.8871,
+      "fees": 13.6508,
+      "slippage": 14.5961,
+      "requested_qty": 432,
       "adv_known": true
     }
   ],
@@ -3832,6 +3866,41 @@
           "current_price": 119.32,
           "market_value": 23267.4,
           "unrealized_pnl": 598.31,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "equity": 906276.26,
+      "cash": 854497.22,
+      "pnl": -93723.74,
+      "positions": [
+        {
+          "symbol": "SWDY.CA",
+          "qty": 195.0,
+          "avg_entry": 116.2517,
+          "current_price": 115.96,
+          "market_value": 22612.2,
+          "unrealized_pnl": -56.89,
+          "side": "long"
+        },
+        {
+          "symbol": "HRHO.CA",
+          "qty": 546.0,
+          "avg_entry": 26.7517,
+          "current_price": 26.7,
+          "market_value": 14578.2,
+          "unrealized_pnl": -28.24,
+          "side": "long"
+        },
+        {
+          "symbol": "EAST.CA",
+          "qty": 432.0,
+          "avg_entry": 33.8354,
+          "current_price": 33.77,
+          "market_value": 14588.64,
+          "unrealized_pnl": -28.25,
           "side": "long"
         }
       ]
