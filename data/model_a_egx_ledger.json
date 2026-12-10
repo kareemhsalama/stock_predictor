@@ -4,15 +4,15 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 885607.7153789125,
+  "cash": 894268.8915533803,
   "positions": {
-    "SWDY.CA": {
-      "qty": 840,
-      "avg_price": 117.06752104536258
+    "TMGH.CA": {
+      "qty": 974,
+      "avg_price": 90.85905463118085
     }
   },
-  "fees_paid": 4117.9051,
-  "slippage_paid": 5525.7055,
+  "fees_paid": 4257.151,
+  "slippage_paid": 5714.2887,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -918,6 +918,33 @@
       "cost": 98336.7177,
       "fees": 73.6973,
       "slippage": 100.6199,
+      "requested_qty": 840,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-10T03:27:07.602812+00:00",
+      "side": "BUY",
+      "symbol": "TMGH.CA",
+      "qty": 974,
+      "price": 90.791,
+      "ref_price": 90.7,
+      "cost": 88496.7192,
+      "fees": 66.3228,
+      "slippage": 88.5994,
+      "requested_qty": 974,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-10T03:27:08.358208+00:00",
+      "side": "SELL",
+      "symbol": "SWDY.CA",
+      "qty": 840,
+      "price": 115.751,
+      "ref_price": 115.87,
+      "proceeds": 97157.8954,
+      "fees": 72.9231,
+      "slippage": 99.9838,
+      "pnl": -1178.8223,
       "requested_qty": 840,
       "adv_known": true
     }
@@ -2236,6 +2263,23 @@
           "current_price": 116.86,
           "market_value": 98162.4,
           "unrealized_pnl": -174.32,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 982610.69,
+      "cash": 894268.89,
+      "pnl": -17389.31,
+      "positions": [
+        {
+          "symbol": "TMGH.CA",
+          "qty": 974.0,
+          "avg_entry": 90.8591,
+          "current_price": 90.7,
+          "market_value": 88341.8,
+          "unrealized_pnl": -154.92,
           "side": "long"
         }
       ]
