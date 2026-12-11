@@ -4009,6 +4009,41 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 906063.65,
+      "cash": 854497.22,
+      "pnl": -93936.35,
+      "positions": [
+        {
+          "symbol": "SWDY.CA",
+          "qty": 195.0,
+          "avg_entry": 116.2517,
+          "current_price": 114.59,
+          "market_value": 22345.05,
+          "unrealized_pnl": -324.04,
+          "side": "long"
+        },
+        {
+          "symbol": "HRHO.CA",
+          "qty": 546.0,
+          "avg_entry": 26.7517,
+          "current_price": 26.61,
+          "market_value": 14529.06,
+          "unrealized_pnl": -77.38,
+          "side": "long"
+        },
+        {
+          "symbol": "EAST.CA",
+          "qty": 432.0,
+          "avg_entry": 33.8354,
+          "current_price": 34.01,
+          "market_value": 14692.32,
+          "unrealized_pnl": 75.43,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
