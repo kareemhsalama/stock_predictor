@@ -4,23 +4,15 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 854497.22312962,
+  "cash": 888733.8415233088,
   "positions": {
-    "SWDY.CA": {
-      "qty": 195,
-      "avg_price": 116.25172780739405
-    },
-    "HRHO.CA": {
-      "qty": 546,
-      "avg_price": 26.75172406095478
-    },
     "EAST.CA": {
       "qty": 432,
       "avg_price": 33.83538687078258
     }
   },
-  "fees_paid": 2177.6572,
-  "slippage_paid": 2855.2272,
+  "fees_paid": 2206.6992,
+  "slippage_paid": 2889.6773,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -788,6 +780,34 @@
       "fees": 13.6508,
       "slippage": 14.5961,
       "requested_qty": 432,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-15T10:16:28.257179+00:00",
+      "side": "SELL",
+      "symbol": "SWDY.CA",
+      "qty": 195,
+      "price": 107.4417,
+      "ref_price": 107.55,
+      "proceeds": 20935.4252,
+      "fees": 15.7134,
+      "slippage": 21.112,
+      "pnl": -1733.6617,
+      "requested_qty": 195,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-15T10:16:28.553720+00:00",
+      "side": "SELL",
+      "symbol": "HRHO.CA",
+      "qty": 546,
+      "price": 24.3856,
+      "ref_price": 24.41,
+      "proceeds": 13301.1932,
+      "fees": 13.3286,
+      "slippage": 13.3381,
+      "pnl": -1305.2482,
+      "requested_qty": 546,
       "adv_known": true
     }
   ],
@@ -4079,12 +4099,27 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 903115.12,
+      "cash": 888733.84,
+      "pnl": -96884.88,
+      "positions": [
+        {
+          "symbol": "EAST.CA",
+          "qty": 432.0,
+          "avg_entry": 33.8354,
+          "current_price": 33.29,
+          "market_value": 14381.28,
+          "unrealized_pnl": -235.61,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
     "peak_price": {
-      "SWDY.CA": 121.94000244140625,
-      "HRHO.CA": 27.299999237060547,
       "EAST.CA": 34.369998931884766
     },
     "bootstrapped": true
