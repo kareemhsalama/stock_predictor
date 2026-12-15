@@ -7222,6 +7222,77 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 97051.91,
+      "cash": 20016.16,
+      "pnl": -2948.0899999999965,
+      "positions": [
+        {
+          "symbol": "AMD",
+          "qty": 8.0,
+          "avg_entry": 494.9475,
+          "current_price": 410.04,
+          "market_value": 3280.32,
+          "unrealized_pnl": -679.26,
+          "side": "long"
+        },
+        {
+          "symbol": "AMGN",
+          "qty": 18.0,
+          "avg_entry": 393.54,
+          "current_price": 467.52,
+          "market_value": 8415.36,
+          "unrealized_pnl": 1331.64,
+          "side": "long"
+        },
+        {
+          "symbol": "COP",
+          "qty": 72.0,
+          "avg_entry": 127.91,
+          "current_price": 125.0,
+          "market_value": 9000.0,
+          "unrealized_pnl": -209.52,
+          "side": "long"
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 63.0,
+          "avg_entry": 266.830794,
+          "current_price": 254.93,
+          "market_value": 16060.59,
+          "unrealized_pnl": -749.750022,
+          "side": "long"
+        },
+        {
+          "symbol": "LLY",
+          "qty": 13.0,
+          "avg_entry": 1150.048462,
+          "current_price": 1353.44,
+          "market_value": 17594.72,
+          "unrealized_pnl": 2644.089994,
+          "side": "long"
+        },
+        {
+          "symbol": "MRK",
+          "qty": 79.0,
+          "avg_entry": 141.873924,
+          "current_price": 135.54,
+          "market_value": 10707.66,
+          "unrealized_pnl": -500.379996,
+          "side": "long"
+        },
+        {
+          "symbol": "TMO",
+          "qty": 18.0,
+          "avg_entry": 618.518889,
+          "current_price": 665.55,
+          "market_value": 11979.9,
+          "unrealized_pnl": 846.559998,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
