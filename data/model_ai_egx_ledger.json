@@ -4133,6 +4133,23 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 903175.6,
+      "cash": 888733.84,
+      "pnl": -96824.4,
+      "positions": [
+        {
+          "symbol": "EAST.CA",
+          "qty": 432.0,
+          "avg_entry": 33.8354,
+          "current_price": 33.43,
+          "market_value": 14441.76,
+          "unrealized_pnl": -175.13,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
