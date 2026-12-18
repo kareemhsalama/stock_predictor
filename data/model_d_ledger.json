@@ -2755,6 +2755,23 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 98296.01,
+      "cash": 94601.76,
+      "pnl": -1703.9900000000052,
+      "positions": [
+        {
+          "symbol": "BAC",
+          "qty": 80.0,
+          "avg_entry": 59.43125,
+          "current_price": 46.1781,
+          "market_value": 3694.248,
+          "unrealized_pnl": -1060.252,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
