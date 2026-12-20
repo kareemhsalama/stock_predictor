@@ -4,15 +4,10 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 888733.8415233088,
-  "positions": {
-    "EAST.CA": {
-      "qty": 432,
-      "avg_price": 33.83538687078258
-    }
-  },
-  "fees_paid": 2206.6992,
-  "slippage_paid": 2889.6773,
+  "cash": 903009.4801820884,
+  "positions": {},
+  "fees_paid": 2220.2715,
+  "slippage_paid": 2903.9866,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -808,6 +803,20 @@
       "slippage": 13.3381,
       "pnl": -1305.2482,
       "requested_qty": 546,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-20T17:28:41.698084+00:00",
+      "side": "SELL",
+      "symbol": "EAST.CA",
+      "qty": 432,
+      "price": 33.0769,
+      "ref_price": 33.11,
+      "proceeds": 14275.6387,
+      "fees": 13.5723,
+      "slippage": 14.3093,
+      "pnl": -341.2485,
+      "requested_qty": 432,
       "adv_known": true
     }
   ],
@@ -4150,6 +4159,13 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "equity": 903009.48,
+      "cash": 903009.48,
+      "pnl": -96990.52,
+      "positions": []
     }
   ],
   "extra": {
