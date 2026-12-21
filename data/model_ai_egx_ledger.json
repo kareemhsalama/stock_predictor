@@ -4166,12 +4166,17 @@
       "cash": 903009.48,
       "pnl": -96990.52,
       "positions": []
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 903009.48,
+      "cash": 903009.48,
+      "pnl": -96990.52,
+      "positions": []
     }
   ],
   "extra": {
-    "peak_price": {
-      "EAST.CA": 34.369998931884766
-    },
+    "peak_price": {},
     "bootstrapped": true
   }
 }
