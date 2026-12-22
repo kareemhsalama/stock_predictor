@@ -3103,6 +3103,50 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 101157.21,
+      "cash": 65595.34,
+      "pnl": 1157.2100000000064,
+      "positions": [
+        {
+          "symbol": "AAPL",
+          "qty": 23.0,
+          "avg_entry": 338.056087,
+          "current_price": 342.05,
+          "market_value": 7867.15,
+          "unrealized_pnl": 91.859999,
+          "side": "long"
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 26.0,
+          "avg_entry": 282.894615,
+          "current_price": 292.03,
+          "market_value": 7592.78,
+          "unrealized_pnl": 237.52001,
+          "side": "long"
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 70.0,
+          "avg_entry": 137.617571,
+          "current_price": 141.48,
+          "market_value": 9903.6,
+          "unrealized_pnl": 270.37003,
+          "side": "long"
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 26.0,
+          "avg_entry": 373.19,
+          "current_price": 392.2437,
+          "market_value": 10198.3362,
+          "unrealized_pnl": 495.3962,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
