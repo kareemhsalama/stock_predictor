@@ -4,10 +4,15 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 903009.4801820884,
-  "positions": {},
-  "fees_paid": 2220.2715,
-  "slippage_paid": 2903.9866,
+  "cash": 880419.1052939923,
+  "positions": {
+    "HRHO.CA": {
+      "qty": 884,
+      "avg_price": 25.554722724090677
+    }
+  },
+  "fees_paid": 2237.2016,
+  "slippage_paid": 2926.5912,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -817,6 +822,19 @@
       "slippage": 14.3093,
       "pnl": -341.2485,
       "requested_qty": 432,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-27T18:12:29.688867+00:00",
+      "side": "BUY",
+      "symbol": "HRHO.CA",
+      "qty": 884,
+      "price": 25.5356,
+      "ref_price": 25.51,
+      "cost": 22590.3749,
+      "fees": 16.9301,
+      "slippage": 22.6046,
+      "requested_qty": 884,
       "adv_known": true
     }
   ],
@@ -4194,6 +4212,23 @@
       "cash": 903009.48,
       "pnl": -96990.52,
       "positions": []
+    },
+    {
+      "date": "2026-12-27",
+      "equity": 902969.95,
+      "cash": 880419.11,
+      "pnl": -97030.05,
+      "positions": [
+        {
+          "symbol": "HRHO.CA",
+          "qty": 884.0,
+          "avg_entry": 25.5547,
+          "current_price": 25.51,
+          "market_value": 22550.84,
+          "unrealized_pnl": -39.53,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
