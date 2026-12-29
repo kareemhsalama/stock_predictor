@@ -3198,6 +3198,23 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 100641.51,
+      "cash": 93090.59,
+      "pnl": 641.5099999999948,
+      "positions": [
+        {
+          "symbol": "GOOGL",
+          "qty": 26.0,
+          "avg_entry": 282.894615,
+          "current_price": 290.42,
+          "market_value": 7550.92,
+          "unrealized_pnl": 195.66001,
+          "side": "long"
+        }
+      ]
     }
   ]
 }
