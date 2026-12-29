@@ -4246,6 +4246,23 @@
           "side": "long"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 902315.79,
+      "cash": 880419.11,
+      "pnl": -97684.21,
+      "positions": [
+        {
+          "symbol": "HRHO.CA",
+          "qty": 884.0,
+          "avg_entry": 25.5547,
+          "current_price": 24.77,
+          "market_value": 21896.68,
+          "unrealized_pnl": -693.69,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {
