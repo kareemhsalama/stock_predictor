@@ -4,10 +4,15 @@
   "market": "EGX",
   "currency": "EGP",
   "initial_budget": 1000000.0,
-  "cash": 977770.6521623791,
-  "positions": {},
-  "fees_paid": 4891.9862,
-  "slippage_paid": 6568.4629,
+  "cash": 880092.1738743314,
+  "positions": {
+    "SWDY.CA": {
+      "qty": 879,
+      "avg_price": 111.12454867809751
+    }
+  },
+  "fees_paid": 4965.1902,
+  "slippage_paid": 6666.267,
   "cost_model_from": "2026-08-20",
   "cost_model": {
     "commission_bps": 5.0,
@@ -1063,6 +1068,19 @@
       "slippage": 87.5368,
       "pnl": -797.3051,
       "requested_qty": 791,
+      "adv_known": true
+    },
+    {
+      "timestamp": "2026-12-31T20:03:40.492526+00:00",
+      "side": "BUY",
+      "symbol": "SWDY.CA",
+      "qty": 879,
+      "price": 111.0413,
+      "ref_price": 110.93,
+      "cost": 97678.4783,
+      "fees": 73.204,
+      "slippage": 97.8041,
+      "requested_qty": 879,
       "adv_known": true
     }
   ],
@@ -2557,6 +2575,23 @@
       "cash": 977770.65,
       "pnl": -22229.35,
       "positions": []
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 977599.64,
+      "cash": 880092.17,
+      "pnl": -22400.36,
+      "positions": [
+        {
+          "symbol": "SWDY.CA",
+          "qty": 879.0,
+          "avg_entry": 111.1245,
+          "current_price": 110.93,
+          "market_value": 97507.47,
+          "unrealized_pnl": -171.01,
+          "side": "long"
+        }
+      ]
     }
   ],
   "extra": {}
